@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌌 Clustering with DBSCAN vs. K-Means: A Comparative Analysis
 
 An interactive Python Jupyter Notebook demonstrating the strengths of Density-Based Spatial Clustering of Applications with Noise (**DBSCAN**) compared to traditional K-Means clustering when dealing with non-linear data structures.
@@ -100,3 +101,7 @@ This notebook runs on a **Python 3** environment and uses the following librarie
 1. Ensure you have the necessary libraries installed:
    ```bash
    pip install pandas matplotlib seaborn scikit-learn jupyter
+=======
+# Introduction_to_dbscan
+A comprehensive guide and practical implementation of the DBSCAN (Density-Based Spatial Clustering of Applications with Noise) algorithm.
+>>>>>>> e03baa58b71800a484b82542726f74d8229fb238
