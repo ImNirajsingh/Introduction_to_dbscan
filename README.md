@@ -59,7 +59,47 @@ An interactive Python Jupyter Notebook focused on simplifying highly dimensional
 ---
 
 ## 📌 Project Overview
-
+PS C:\Educational Coding\ML Work\DBSCAN> git init
+Initialized empty Git repository in C:/Educational Coding/ML Work/DBSCAN/.git/
+PS C:\Educational Coding\ML Work\DBSCAN> git remote remove origin
+error: No such remote: 'origin'
+PS C:\Educational Coding\ML Work\DBSCAN> git remote add origin https://github.com/ImNirajsingh/Introduction_to_dbscan.git
+PS C:\Educational Coding\ML Work\DBSCAN> git remote -v
+origin  https://github.com/ImNirajsingh/Introduction_to_dbscan.git (fetch)
+origin  https://github.com/ImNirajsingh/Introduction_to_dbscan.git (push)
+PS C:\Educational Coding\ML Work\DBSCAN> git pull origin main --allow-unrelated-histories
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 987 bytes | 24.00 KiB/s, done.
+ * branch            main       -> FETCH_HEAD
+ * [new branch]      main       -> origin/main
+error: The following untracked working tree files would be overwritten by merge:
+        README.md
+Please move or remove them before you merge.
+PS C:\Educational Coding\ML Work\DBSCAN> git add .
+warning: in the working copy of 'PCAdimension.ipynb', LF will be replaced by CRLF the next time Git touches it
+PS C:\Educational Coding\ML Work\DBSCAN> git commit -m "Added DBSCAN project"
+[master (root-commit) 7f19659] Added DBSCAN project
+ 3 files changed, 1077 insertions(+)
+ create mode 100644 PCAdimension.ipynb
+ create mode 100644 README.md
+ create mode 100644 dbscan.ipynb
+PS C:\Educational Coding\ML Work\DBSCAN> git push -u origin main
+error: failed to push some refs to 'https://github.com/ImNirajsingh/Introduction_to_dbscan.git'
+PS C:\Educational Coding\ML Work\DBSCAN> git pull origin main --allow-unrelated-histories
+From https://github.com/ImNirajsingh/Introduction_to_dbscan
+ * branch            main       -> FETCH_HEAD
+Auto-merging README.md
+CONFLICT (add/add): Merge conflict in README.md
+Automatic merge failed; fix conflicts and then commit the result.
+PS C:\Educational Coding\ML Work\DBSCAN> git add .
+>> git commit -m "Resolved merge conflict"
+>> git push origin main
+[master 217e01e] Resolved merge conflict
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/ImNirajsingh/Introduction_to_dbscan.git'
+PS C:\Educational Coding\ML Work\DBSCAN> 
 Visualizing data with more than 3 dimensions is practically impossible for the human eye. This notebook explores how PCA mathematically transforms high-dimensional features into orthogonal "Principal Components." By isolating the components that hold the most variance, we can plot complex data onto a simple 2D graph.
 
 ---
