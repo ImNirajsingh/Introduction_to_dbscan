@@ -36,8 +36,13 @@ This notebook runs on a **Python 3** environment and utilizes the following data
 * Initializes and fits the **DBSCAN** algorithm with defined hyper-parameters (e.g., `eps=0.5`, `min_samples=5`).
 * Evaluates how the density-based approach maps the clusters compared to standard centroid-based approaches.
 
+<img width="587" height="432" alt="image" src="https://github.com/user-attachments/assets/b87fc31c-83d3-4916-9544-73f3aabf00e7" />
+
+
 ### 4. Visualizing the Results
 * Uses `seaborn.scatterplot` to map the dataset and color-code the points based on their predicted cluster labels, clearly illustrating the clustering boundaries.
+
+<img width="587" height="432" alt="image" src="https://github.com/user-attachments/assets/5c32274e-3583-4908-846f-4a8cf30f2b56" />
 
 ---
 
@@ -92,6 +97,8 @@ This notebook runs on a **Python 3** environment and uses the following librarie
 ### 4. 2D Visualization
 * Constructs a new Pandas DataFrame containing the extracted components (`PC1` and `PC2`) alongside their true cluster labels.
 * Employs `seaborn.scatterplot` to map the new 2D data, demonstrating how the original 3 clusters remain distinctly separable even after dropping 3 spatial dimensions.
+* 
+<img width="565" height="433" alt="image" src="https://github.com/user-attachments/assets/f6a4b0bb-1503-40a5-91a2-97b536f78569" />
 
 ---
 
